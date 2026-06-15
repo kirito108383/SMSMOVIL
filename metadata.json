@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SyncSMS",
+  "description": "Recibe códigos de verificación en tu SIM y visualízalos en tiempo real desde tu PC durante tus clases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
